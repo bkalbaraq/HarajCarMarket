@@ -1,0 +1,15 @@
+﻿step,listings,pct_of_total,listings_reaching_step
+01 Different car than searched,283,10.9,2593
+02 Parts / accessories ad,647,25.0,2310
+03 Wanted-to-buy post,3,0.1,1663
+04 Car for rent,6,0.2,1660
+05 Loan takeover / instalments only,77,3.0,1654
+06 Already sold,7,0.3,1577
+07 No asking price (bidding),865,33.4,1570
+08 Price quoted is the current bid (السوم),94,3.6,705
+09 Price outside 5k-1.5M SAR,7,0.3,611
+10 Model year not found,1,0.0,604
+11 Model year outside 1990-2027,1,0.0,603
+"12 Major damage (salvage, burned, airbags...)",5,0.2,602
+13 Price outlier vs similar cars,14,0.5,597
+"14 Clean, analysis-ready",583,22.5,583

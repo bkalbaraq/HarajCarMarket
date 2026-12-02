@@ -1,0 +1,5 @@
+﻿body_type,origin,models,listings_used,pct_value_lost_per_year,ci_low,ci_high
+SUV,Japanese,"Land Cruiser, Pajero",86,7.6,6.1,9.0
+SUV,American,"Tahoe, Yukon",104,13.3,12.3,14.3
+Sedan,Japanese,"Accord, Camry",42,9.3,7.9,10.7
+Sedan,Korean,"Accent, Elantra, Sonata",233,11.1,10.6,11.6

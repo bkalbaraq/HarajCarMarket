@@ -1,0 +1,11 @@
+﻿model,make,body_type,clean_listings,median_price_sar,avg_price_sar,oldest_year,newest_year,with_mileage,avg_mileage_km
+Elantra,Hyundai,Sedan,101,53000,52160,2007,2027,62,238342
+Accent,Hyundai,Sedan,95,30000,37762,2005,2027,61,252180
+Yukon,GMC,SUV,83,190000,165876,1996,2026,56,208375
+Pajero,Mitsubishi,SUV,76,40000,40461,2002,2022,75,255840
+Sonata,Hyundai,Sedan,55,46000,56364,2009,2027,41,206366
+Tahoe,Chevrolet,SUV,52,73500,85971,1995,2026,46,243370
+Accord,Honda,Sedan,42,33000,39776,2002,2025,38,278456
+Land Cruiser,Toyota,SUV,37,228000,203469,1999,2026,20,207800
+Camry,Toyota,Sedan,27,48000,56147,1998,2026,22,347455
+Hilux,Toyota,Pickup,15,62000,73633,1992,2027,10,248500

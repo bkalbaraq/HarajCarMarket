@@ -1,0 +1,5 @@
+﻿mileage_band,listings,pct_vs_same_model_year,ci_low,ci_high
+1) under 100k km,44,8.1,2.1,14.0
+2) 100k-200k km,50,2.3,-4.9,9.6
+3) 200k-300k km,46,-0.2,-6.4,6.0
+4) 300k+ km,49,-7.4,-13.5,-1.4

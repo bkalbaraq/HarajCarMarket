@@ -1,0 +1,7 @@
+﻿attribute,value,listings,pct_vs_similar_cars,ci_low,ci_high
+Trim,Full option (فل كامل),58,15.0,8.4,21.6
+Trim,Mid (نص فل),18,3.9,-7.6,15.3
+Trim,Standard (ستاندر),29,-6.1,-10.8,-1.4
+Spec origin,Imported (وارد),25,3.4,-8.1,14.9
+Spec origin,GCC spec (خليجي),25,0.9,-6.4,8.1
+Spec origin,Saudi spec (سعودي),53,0.3,-4.3,4.9

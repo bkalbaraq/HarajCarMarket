@@ -1,0 +1,224 @@
+{
+  "models": [
+    {
+      "model_id": 1,
+      "search_term": "كامري",
+      "name_en": "Camry",
+      "make": "Toyota",
+      "body_type": "Sedan",
+      "origin": "Japanese"
+    },
+    {
+      "model_id": 2,
+      "search_term": "اكورد",
+      "name_en": "Accord",
+      "make": "Honda",
+      "body_type": "Sedan",
+      "origin": "Japanese"
+    },
+    {
+      "model_id": 3,
+      "search_term": "اكسنت",
+      "name_en": "Accent",
+      "make": "Hyundai",
+      "body_type": "Sedan",
+      "origin": "Korean"
+    },
+    {
+      "model_id": 4,
+      "search_term": "النترا",
+      "name_en": "Elantra",
+      "make": "Hyundai",
+      "body_type": "Sedan",
+      "origin": "Korean"
+    },
+    {
+      "model_id": 5,
+      "search_term": "سوناتا",
+      "name_en": "Sonata",
+      "make": "Hyundai",
+      "body_type": "Sedan",
+      "origin": "Korean"
+    },
+    {
+      "model_id": 6,
+      "search_term": "لاندكروزر",
+      "name_en": "Land Cruiser",
+      "make": "Toyota",
+      "body_type": "SUV",
+      "origin": "Japanese"
+    },
+    {
+      "model_id": 7,
+      "search_term": "باجيرو",
+      "name_en": "Pajero",
+      "make": "Mitsubishi",
+      "body_type": "SUV",
+      "origin": "Japanese"
+    },
+    {
+      "model_id": 8,
+      "search_term": "يوكن",
+      "name_en": "Yukon",
+      "make": "GMC",
+      "body_type": "SUV",
+      "origin": "American"
+    },
+    {
+      "model_id": 9,
+      "search_term": "تاهو",
+      "name_en": "Tahoe",
+      "make": "Chevrolet",
+      "body_type": "SUV",
+      "origin": "American"
+    },
+    {
+      "model_id": 10,
+      "search_term": "هايلكس",
+      "name_en": "Hilux",
+      "make": "Toyota",
+      "body_type": "Pickup",
+      "origin": "Japanese"
+    }
+  ],
+  "cities": [
+    {
+      "city_id": 1,
+      "name_ar": "الرياض",
+      "name_en": "Riyadh",
+      "region": "Central"
+    },
+    {
+      "city_id": 2,
+      "name_ar": "القصيم",
+      "name_en": "Qassim",
+      "region": "Central"
+    },
+    {
+      "city_id": 3,
+      "name_ar": "الشرقيه",
+      "name_en": "Eastern Province",
+      "region": "Eastern"
+    },
+    {
+      "city_id": 4,
+      "name_ar": "جده",
+      "name_en": "Jeddah",
+      "region": "Western"
+    },
+    {
+      "city_id": 5,
+      "name_ar": "أبها",
+      "name_en": "Abha",
+      "region": "Southern"
+    },
+    {
+      "city_id": 6,
+      "name_ar": "مكه",
+      "name_en": "Makkah",
+      "region": "Western"
+    },
+    {
+      "city_id": 7,
+      "name_ar": "المدينة",
+      "name_en": "Madinah",
+      "region": "Western"
+    },
+    {
+      "city_id": 8,
+      "name_ar": "الطايف",
+      "name_en": "Taif",
+      "region": "Western"
+    },
+    {
+      "city_id": 9,
+      "name_ar": "تبوك",
+      "name_en": "Tabuk",
+      "region": "Northern"
+    },
+    {
+      "city_id": 10,
+      "name_ar": "حفر الباطن",
+      "name_en": "Hafar Al-Batin",
+      "region": "Eastern"
+    },
+    {
+      "city_id": 11,
+      "name_ar": "حائل",
+      "name_en": "Hail",
+      "region": "Northern"
+    },
+    {
+      "city_id": 12,
+      "name_ar": "جيزان",
+      "name_en": "Jazan",
+      "region": "Southern"
+    },
+    {
+      "city_id": 13,
+      "name_ar": "نجران",
+      "name_en": "Najran",
+      "region": "Southern"
+    },
+    {
+      "city_id": 14,
+      "name_ar": "الجوف",
+      "name_en": "Al-Jouf",
+      "region": "Northern"
+    },
+    {
+      "city_id": 15,
+      "name_ar": "الباحة",
+      "name_en": "Al-Baha",
+      "region": "Southern"
+    },
+    {
+      "city_id": 16,
+      "name_ar": "عرعر",
+      "name_en": "Arar",
+      "region": "Northern"
+    },
+    {
+      "city_id": 17,
+      "name_ar": "ينبع",
+      "name_en": "Yanbu",
+      "region": "Western"
+    },
+    {
+      "city_id": 18,
+      "name_ar": "محايل عسير",
+      "name_en": "Muhayil Asir",
+      "region": "Southern"
+    },
+    {
+      "city_id": 19,
+      "name_ar": "بارق",
+      "name_en": "Bariq",
+      "region": "Southern"
+    },
+    {
+      "city_id": 20,
+      "name_ar": "بيش",
+      "name_en": "Baish",
+      "region": "Southern"
+    },
+    {
+      "city_id": 21,
+      "name_ar": "العيص",
+      "name_en": "Al-Ais",
+      "region": "Western"
+    },
+    {
+      "city_id": 22,
+      "name_ar": "بلقرن",
+      "name_en": "Balqarn",
+      "region": "Southern"
+    },
+    {
+      "city_id": 23,
+      "name_ar": "البحرين",
+      "name_en": "Bahrain",
+      "region": "Outside KSA"
+    }
+  ]
+}
